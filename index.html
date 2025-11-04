@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>¡Dona Ahora!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 1200px;
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .top-message {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #005ea8;
+      margin-bottom: 10px;
+    }
+
+    .thanks-message {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #444;
+      margin-bottom: 30px;
+    }
+
+    .image-text-row {
+      display: flex;
+      gap: 30px;
+      margin-bottom: 20px;
+    }
+
+    .image-placeholder {
+      flex: 0 0 500px;
+      height: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 300px;
+    }
+
+    .image-placeholder img.main-image {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .story-part1 {
+      flex: 1;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .story-part2 {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #333;
+      margin-bottom: 40px;
+    }
+
+    .donation-info {
+      max-width: 800px;
+      margin: 0 auto 40px auto;
+      font-size: 1.1rem;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    .donation-container {
+      background-color: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      max-width: 800px;
+      width: 100%;
+      text-align: center;
+      margin: 0 auto;
+      margin-top: 50px;
+    }
+
+    h1 {
+      color: #005ea8;
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin-bottom: 15px;
+    }
+
+    .amount-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .amount-buttons button {
+      background-color: #f2f2f2;
+      border: 2px solid transparent;
+      border-radius: 30px;
+      padding: 10px 20px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .amount-buttons button:hover,
+    .amount-buttons button.selected {
+      background-color: #005ea8;
+      color: white;
+      border-color: #004a86;
+    }
+
+    .custom-amount {
+      margin: 20px 0;
+    }
+
+    .custom-amount input {
+      width: 100%;
+      padding: 12px;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    #paypal-button-container {
+      margin-top: 20px;
+    }
+
+    .secure-note {
+      font-size: 0.9rem;
+      color: #888;
+      margin-top: 15px;
+    }
+
+    @media (max-width: 900px) {
+      .image-text-row {
+        flex-direction: column;
+      }
+      .image-placeholder {
+        width: 100%;
+        height: auto;
+        min-width: auto;
+      }
+      .story-part1 {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-message">
+      Ayuda a Marcos a vencer el cáncer
+    </div>
+    <p class="thanks-message">
+      Gracias por visitar esta página. Tu apoyo puede cambiar la vida de Marcos.
+    </p>
+
+    <div class="image-text-row">
+      <div class="image-placeholder">
+        <img src="marcos.jpg" alt="Foto de Marcos sonriendo" class="main-image" />
+      </div>
+
+      <div class="story-part1">
+        <p>
+          Marcos es un niño de 7 años que vive en un pequeño pueblo de azua en la República Dominicana. Su familia, humilde y trabajadora, enfrenta grandes retos diarios para salir adelante. Su mamá vende productos en el mercado y su papá trabaja en la construcción, pero los recursos no alcanzan para cubrir todas las necesidades básicas.
+        </p>
+        <p>
+          Hace poco, Marcos comenzó a sentir un cansancio inusual y dolores que preocuparon profundamente a sus padres. Tras varios exámenes, llegó la noticia que cambió sus vidas: Marcos fue diagnosticado con Leucemia Linfoblástica Aguda (LLA). La familia quedó devastada, pero rápidamente comenzó a buscar ayuda sin rendirse ante la adversidad. Aunque el diagnóstico fue un golpe muy duro, mantienen viva la esperanza de ver a Marcos sano y feliz nuevamente.
+        </p>
+      </div>
+    </div>
+
+    <div class="story-part2">
+      <p>
+        Esta enfermedad requiere tratamientos largos y costosos, que su familia no puede costear por sí sola. Sin embargo, Marcos no pierde la esperanza ni la alegría que lo caracterizan. Sueña con volver a jugar libremente en los campos, ir a la escuela con sus amigos y ayudar a su familia a salir adelante.
+      </p>
+      <p>
+        Tu ayuda es fundamental para que Marcos reciba la atención médica que necesita. Cada donación, por pequeña que sea, contribuye a cubrir medicamentos, consultas y cuidados especializados que pueden salvar su vida.
+      </p>
+      <p>
+        Juntos, podemos darle a Marcos una oportunidad real de vencer esta batalla y construir un futuro lleno de esperanza y sueños cumplidos. Gracias por abrir tu corazón y ser parte de esta causa.
+      </p>
+    </div>
+
+    <p class="donation-info">
+      Las donaciones recaudadas serán destinadas a la compra de medicamentos esenciales como quimioterapia, analgésicos y suplementos nutricionales, además de cubrir gastos de consultas médicas, tratamientos especializados y transporte para las citas hospitalarias.
+    </p>
+
+    <div class="donation-container">
+      <h1>¡Dona Ahora!</h1>
+      <p>Tu donación apoyará a un niño con cáncer</p>
+
+      <div class="amount-buttons">
+        <button data-amount="5">5 €</button>
+        <button data-amount="10">10 €</button>
+        <button data-amount="25">25 €</button>
+        <button data-amount="50">50 €</button>
+        <button data-amount="100">100 €</button>
+      </div>
+
+      <div class="custom-amount">
+        <input type="number" id="customAmount" placeholder="Ingrese el Monto (€)" min="1" />
+      </div>
+
+      <div id="paypal-button-container"></div>
+
+      <div class="secure-note">Donación segura con PayPal</div>
+    </div>
+  </div>
+
+  <!-- SDK de PayPal con tu nuevo Client ID -->
+  <script src="https://www.paypal.com/sdk/js?client-id=AR6AIbf96Sb_95-6oDXuBoDVcVfKoA5z20ihfnBgga16ZEivGfM3KaFR59tjSWlskMpwiDKbKSh39fyy&currency=EUR&disable-funding=card,credit"></script>
+
+  <script>
+    const buttons = document.querySelectorAll('.amount-buttons button');
+    const customInput = document.getElementById('customAmount');
+
+    let selectedAmount = null;
+
+    buttons.forEach(button => {
+      button.addEventListener('click', () => {
+        buttons.forEach(btn => btn.classList.remove('selected'));
+        button.classList.add('selected');
+        customInput.value = button.dataset.amount;
+        selectedAmount = parseFloat(button.dataset.amount);
+      });
+    });
+
+    customInput.addEventListener('input', () => {
+      buttons.forEach(btn => btn.classList.remove('selected'));
+      selectedAmount = parseFloat(customInput.value);
+    });
+
+    paypal.Buttons({
+      style: {
+        color: 'blue',
+        shape: 'pill',
+        label: 'paypal',
+        height: 40
+      },
+      createOrder: function(data, actions) {
+        let amount = parseFloat(customInput.value);
+        if (isNaN(amount) || amount <= 0) {
+          alert("Por favor, ingresa una cantidad válida para donar.");
+          return;
+        }
+        return actions.order.create({
+          purchase_units: [{
+            amount: {
+              value: amount.toFixed(2)
+            }
+          }]
+        });
+      },
+      onApprove: function(data, actions) {
+        return actions.order.capture().then(function(details) {
+          window.location.href = "gracias.html";
+        });
+      }
+    }).render('#paypal-button-container');
+  </script>
+</body>
+</html>
+
